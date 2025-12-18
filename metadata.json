@@ -1,0 +1,8 @@
+{
+  "name": "DGram Portal - Digital Gram Panchayat",
+  "description": "A comprehensive digital governance platform for rural communities, featuring administrative dashboards, service requests, and community engagement tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
